@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Syed Bilal Haider
-I am a AI Software Engineer with nearly 3 years of professional experience building scalable web applications, designing user-friendly interfaces, and developing backend systems.
+I am a AI Software Engineer with  3 years of professional experience building scalable web applications, designing user-friendly interfaces, and developing backend systems.
 
 My core expertise is React, Next.js, TypeScript, and Node.js, with additional experience in Python, cloud technologies, databases, and AI/LLM integrations.
 
